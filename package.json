@@ -1,0 +1,13 @@
+{
+  "name": "playwright-framework",
+  "version": "1.0.0",
+  "description": "Playwright tests for Salesforce",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.42.1"
+  }
+}
